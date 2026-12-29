@@ -60,9 +60,9 @@ Major areas: Computer Science and Statistics
 
 ## Contact
 
-- **GitHub:** [Add your GitHub profile URL]
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **Email:** [Add your professional email address]
+- **GitHub:** https://github.com/samkeh612
+- **LinkedIn:** https://www.linkedin.com/in/samkelisiwe-maduna-459902340/
+- **Email:** samkehgubevu@gmail.com
 
 ---
 
